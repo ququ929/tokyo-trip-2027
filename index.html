@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>⛄ 2027 東京親子 8天7夜 雪國精華遊</title>
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <!-- Google Fonts: Inter & Noto Sans TC -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -153,7 +153,7 @@
   <nav
     id="main-tabs-nav"
     aria-label="主要功能分頁"
-    class="sticky top-0 z-30 bg-white/92 backdrop-blur-md border-b border-ice-100 shadow-sm"
+    class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-ice-100 shadow-sm"
   >
     <div class="max-w-5xl mx-auto px-3 sm:px-6 py-2.5">
       <div class="grid grid-cols-3 gap-1.5 sm:gap-3" role="tablist">
@@ -417,7 +417,7 @@
           <!-- 交通票券策略醒目提示框 -->
           <div class="lg:col-span-5 rounded-2xl bg-gradient-to-br from-amberwarm-50 to-orange-50/80 border-2 border-amberwarm-300 p-4 sm:p-5 flex flex-col justify-between gap-3">
             <div>
-              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amberwarm-500 text-white text-xs font-extrabold mb-3 shadow-xs">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amberwarm-500 text-white text-xs font-extrabold mb-3 shadow-sm">
                 <span>💡</span> 交通票券與機場最佳路線
               </div>
               <h3 class="text-lg font-extrabold text-amber-950 mb-2">
@@ -440,7 +440,7 @@
         <!-- 2026/11 日本新制機場退稅提醒卡片 -->
         <div class="rounded-2xl bg-gradient-to-r from-rose-50 via-orange-50/90 to-amberwarm-50 border-2 border-rose-200 p-4 sm:p-5 space-y-2">
           <div class="flex flex-wrap items-center gap-2">
-            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rose-600 text-white text-xs font-extrabold shadow-xs">
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rose-600 text-white text-xs font-extrabold shadow-sm">
               ⚠️ 2026/11 日本新制上路
             </span>
             <h3 class="text-base sm:text-lg font-extrabold text-rose-950">日本免稅全面改為「機場退稅制」重點提醒</h3>
@@ -532,7 +532,7 @@
   <!-- 自訂確認重置彈窗（不使用 alert / confirm） -->
   <div
     id="reset-modal"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/45 backdrop-blur-xs p-4"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/45 backdrop-blur-sm p-4"
     role="dialog"
     aria-modal="true"
     aria-labelledby="reset-modal-title"
@@ -564,7 +564,7 @@
   <!-- 輕量提示 Toast -->
   <div
     id="toast"
-    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-slate-900/92 text-white text-sm font-bold shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-2"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-slate-900/90 text-white text-sm font-bold shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-2"
     role="status"
     aria-live="polite"
   ></div>
@@ -951,7 +951,7 @@
             : 'border border-ice-100 bg-white shadow-md shadow-ice-900/5';
 
           const dayBadgeStyle = day.isHighlight
-            ? 'bg-gradient-to-r from-ice-600 to-sky-500 text-white shadow-xs'
+            ? 'bg-gradient-to-r from-ice-600 to-sky-500 text-white shadow-sm'
             : 'bg-ice-100 text-ice-800';
 
           const subBlocksHtml = day.subBlocks
@@ -1005,7 +1005,7 @@
                     href="${link.url}"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-ice-600 hover:bg-ice-700 text-white text-xs sm:text-sm font-bold shadow-xs transition active:scale-95"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-ice-600 hover:bg-ice-700 text-white text-xs sm:text-sm font-bold shadow-sm transition active:scale-95"
                   >
                     <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                     <span>${link.label}</span>
@@ -1040,7 +1040,7 @@
                   </span>
                   ${
                     day.isHighlight
-                      ? `<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-extrabold bg-amberwarm-500 text-white shadow-xs">${day.highlightBadge}</span>`
+                      ? `<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-extrabold bg-amberwarm-500 text-white shadow-sm">${day.highlightBadge}</span>`
                       : ''
                   }
                 </div>
@@ -1080,7 +1080,8 @@
     function loadChecklistState() {
       try {
         const saved = localStorage.getItem(STORAGE_KEY_CHECKLIST);
-        checklistState = saved ? JSON.parse(saved) : {};
+        const parsed = saved ? JSON.parse(saved) : {};
+        checklistState = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
       } catch (err) {
         checklistState = {};
       }
@@ -1100,7 +1101,7 @@
         .map((item) => {
           const checked = Boolean(checklistState[item.id]);
           const urgentTagHtml = item.urgentBadge
-            ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-rose-600 text-white shadow-xs shrink-0">${item.urgentBadge}</span>`
+            ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-rose-600 text-white shadow-sm shrink-0">${item.urgentBadge}</span>`
             : '';
           return `
             <label
@@ -1185,20 +1186,39 @@
       }, 2200);
     }
 
-    function copyText(text, successMsg) {
+    function copyTextFallback(text) {
       try {
         const textarea = document.createElement('textarea');
         textarea.value = text;
+        textarea.setAttribute('readonly', '');
         textarea.style.position = 'fixed';
+        textarea.style.top = '0';
+        textarea.style.left = '0';
         textarea.style.opacity = '0';
         document.body.appendChild(textarea);
+        textarea.focus();
         textarea.select();
-        document.execCommand('copy');
+        textarea.setSelectionRange(0, text.length);
+        const ok = document.execCommand('copy');
         document.body.removeChild(textarea);
-        showToast(successMsg || '已複製到剪貼簿');
+        return ok === true;
       } catch (err) {
-        showToast('無法自動複製，請手動選取文字');
+        return false;
       }
+    }
+
+    async function copyText(text, successMsg) {
+      let ok = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          ok = true;
+        } catch (err) {
+          ok = false;
+        }
+      }
+      if (!ok) ok = copyTextFallback(text);
+      showToast(ok ? (successMsg || '已複製到剪貼簿') : '無法自動複製，請手動長按選取文字');
     }
 
     /* =====================================================================
